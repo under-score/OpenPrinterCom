@@ -1,0 +1,242 @@
+{
+ "models": {
+  "R3000": {
+   "readKey": [
+    0,
+    99
+   ],
+   "writeKey": [
+    77,
+    111,
+    114,
+    105,
+    121,
+    117,
+    116,
+    97
+   ],
+   "serialNumber": [
+    [
+     432,
+     433,
+     434,
+     435,
+     436,
+     437,
+     438,
+     439,
+     440,
+     441
+    ]
+   ],
+   "waste": [
+    {
+     "name": "main_waste",
+     "oids": [
+      89,
+      90
+     ],
+     "divider": 141.5
+    },
+    {
+     "name": "borderless_waste",
+     "oids": [
+      91,
+      92
+     ],
+     "divider": 141.5
+    },
+    {
+     "name": "third_waste",
+     "oids": [
+      93,
+      94
+     ],
+     "divider": 142.0
+    }
+   ],
+   "rawWasteReset": [
+    [
+     83,
+     0
+    ],
+    [
+     84,
+     0
+    ],
+    [
+     85,
+     0
+    ],
+    [
+     86,
+     0
+    ],
+    [
+     87,
+     0
+    ],
+    [
+     88,
+     0
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     91,
+     0
+    ],
+    [
+     92,
+     0
+    ],
+    [
+     93,
+     0
+    ],
+    [
+     94,
+     0
+    ]
+   ],
+   "fatalErrors": [
+    74,
+    353,
+    354,
+    355,
+    356
+   ],
+   "memorySize": 512,
+   "stats": [
+    {
+     "name": "Manual cleaning counter",
+     "oids": [
+      362
+     ]
+    },
+    {
+     "name": "Timer cleaning counter",
+     "oids": [
+      364
+     ]
+    },
+    {
+     "name": "Ink replacement cleaning counter",
+     "oids": [
+      363
+     ]
+    },
+    {
+     "name": "Total print pass counter",
+     "oids": [
+      183,
+      182,
+      181,
+      180
+     ]
+    },
+    {
+     "name": "Total print page counter",
+     "oids": [
+      179,
+      178,
+      177,
+      176
+     ]
+    },
+    {
+     "name": "Total print CD-R counter",
+     "oids": [
+      185,
+      184
+     ]
+    },
+    {
+     "name": "Total print page counter - fine paper",
+     "oids": [
+      211,
+      210,
+      209,
+      208
+     ]
+    },
+    {
+     "name": "Total print page counter - board paper",
+     "oids": [
+      193,
+      192
+     ]
+    },
+    {
+     "name": "Total print page counter - roll paper",
+     "oids": [
+      106,
+      105,
+      104,
+      103
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Yellow",
+     "oids": [
+      399
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Light Magenta",
+     "oids": [
+      400
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Light Cyan",
+     "oids": [
+      401
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Magenta",
+     "oids": [
+      402
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Cyan",
+     "oids": [
+      403
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Light Grey",
+     "oids": [
+      404
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Grey",
+     "oids": [
+      405
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Photo Black",
+     "oids": [
+      406
+     ]
+    },
+    {
+     "name": "Ink replacement counter - Matte Black",
+     "oids": [
+      407
+     ]
+    }
+   ]
+  }
+ }
+}

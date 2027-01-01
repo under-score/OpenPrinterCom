@@ -1,0 +1,362 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03C24907FB50FDEDBC068EBF /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64A5F64520581D082374BE9B /* Components.swift */; };
+		0CE180275C129BA4F7A31BD7 /* Sockets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AAEE623B241A88CD8DAB835 /* Sockets.swift */; };
+		0EA6E59FFCE169E9B636CBE2 /* Printing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0723E0D15CEC2006588FFBD4 /* Printing.swift */; };
+		2004CA1126A3C8575C09DB0D /* Errors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 643BA831B90B6154D8A907E8 /* Errors.swift */; };
+		448A7970A81E163A800E3CFA /* EpsonPrinter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24C9864DAE91562E65B63155 /* EpsonPrinter.swift */; };
+		4E0E2EC4B8A2774707DC3F6F /* StatusParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C22B4E68F7CD1E34C7791D3 /* StatusParser.swift */; };
+		6587F0AE4FF5FF5340CF7ACC /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F5E81911559FC589C8EDCBA /* AppModel.swift */; };
+		887A775C0B3619DDE30F0D82 /* USBPipe.c in Sources */ = {isa = PBXBuildFile; fileRef = 8A9C4A20305DA43DE52FBB58 /* USBPipe.c */; };
+		92BD27EEFD8E8B17905318D6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ADDC7B11B4420569C0985B13 /* Assets.xcassets */; };
+		9444584676C0B836C4B79F36 /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E991CAAC4A461398ED588C30 /* ConnectView.swift */; };
+		97ED21C377C03BF1BB94464C /* Transport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D265D1460D8DB31BAF356CB /* Transport.swift */; };
+		A7AC5740F67EAA0F2E92F7B4 /* Pages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE64CBFA9E491D9CFCBCD8A /* Pages.swift */; };
+		BD761EDE980363801595732F /* AdvancedPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E17E11C11FAF263052A3BE3 /* AdvancedPages.swift */; };
+		C57031CF9815ED2B61A34EE9 /* SimulatedPrinter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E48F1CFD01669CDA433FB44F /* SimulatedPrinter.swift */; };
+		C60727ECED4824D26BA39E54 /* color_pattern.bin in Resources */ = {isa = PBXBuildFile; fileRef = B60D90B7F77718FCDE3C95C3 /* color_pattern.bin */; };
+		C6B0A7D8FF12222B6424F8AA /* MacUSB.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9739BDFACC2542F83FA74E5C /* MacUSB.swift */; };
+		D18250B3CBC6FFD147018686 /* USBTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18EEEC901A4315B9D4B80A67 /* USBTransport.swift */; };
+		DC9FAE570192D37C27935F1A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDBA6488558BE8A14CC45155 /* ContentView.swift */; };
+		DF04D90C97DC1EA722EC926A /* PrinterDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29A410E4E96FE0D4D11E7E0D /* PrinterDatabase.swift */; };
+		E10B0B85FEC05FC3CFEA7699 /* Discovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4A6B4A2CE1FA5A14EE3BBA /* Discovery.swift */; };
+		F2E6823A87ADC8AE03DBE50A /* OpenPrinterComApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4475A74890820ACA94AE0E50 /* OpenPrinterComApp.swift */; };
+		F4CA85BC0561971018B4122A /* SNMP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E7F98CE5416D621E5710AB4 /* SNMP.swift */; };
+		F6AD61098EDF57F88CBE9529 /* printers.json in Resources */ = {isa = PBXBuildFile; fileRef = 8A679140A918E866E457978F /* printers.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0723E0D15CEC2006588FFBD4 /* Printing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Printing.swift; sourceTree = "<group>"; };
+		0AAEE623B241A88CD8DAB835 /* Sockets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sockets.swift; sourceTree = "<group>"; };
+		0E17E11C11FAF263052A3BE3 /* AdvancedPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedPages.swift; sourceTree = "<group>"; };
+		18EEEC901A4315B9D4B80A67 /* USBTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USBTransport.swift; sourceTree = "<group>"; };
+		1D265D1460D8DB31BAF356CB /* Transport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transport.swift; sourceTree = "<group>"; };
+		24C9864DAE91562E65B63155 /* EpsonPrinter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpsonPrinter.swift; sourceTree = "<group>"; };
+		29A410E4E96FE0D4D11E7E0D /* PrinterDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterDatabase.swift; sourceTree = "<group>"; };
+		2F5E81911559FC589C8EDCBA /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		3905D7917F2B3429490B01CF /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		3E4A6B4A2CE1FA5A14EE3BBA /* Discovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Discovery.swift; sourceTree = "<group>"; };
+		4475A74890820ACA94AE0E50 /* OpenPrinterComApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenPrinterComApp.swift; sourceTree = "<group>"; };
+		5EE64CBFA9E491D9CFCBCD8A /* Pages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pages.swift; sourceTree = "<group>"; };
+		643BA831B90B6154D8A907E8 /* Errors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Errors.swift; sourceTree = "<group>"; };
+		64A5F64520581D082374BE9B /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		707A1B8AA6F495C9BF6658C2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7C22B4E68F7CD1E34C7791D3 /* StatusParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusParser.swift; sourceTree = "<group>"; };
+		8A679140A918E866E457978F /* printers.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = printers.json; sourceTree = "<group>"; };
+		8A9C4A20305DA43DE52FBB58 /* USBPipe.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = USBPipe.c; sourceTree = "<group>"; };
+		9739BDFACC2542F83FA74E5C /* MacUSB.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacUSB.swift; sourceTree = "<group>"; };
+		9E7F98CE5416D621E5710AB4 /* SNMP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SNMP.swift; sourceTree = "<group>"; };
+		A1923951A2C0EC5E05F6868D /* USBPipe.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = USBPipe.h; sourceTree = "<group>"; };
+		ADDC7B11B4420569C0985B13 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B60D90B7F77718FCDE3C95C3 /* color_pattern.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = color_pattern.bin; sourceTree = "<group>"; };
+		BBE71E344F9F6EEE4AEA0D41 /* OpenPrinterCom-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "OpenPrinterCom-Bridging-Header.h"; sourceTree = "<group>"; };
+		D2A57DC1D883FD21FB995169 /* OpenPrinterCom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenPrinterCom.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E48F1CFD01669CDA433FB44F /* SimulatedPrinter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatedPrinter.swift; sourceTree = "<group>"; };
+		E991CAAC4A461398ED588C30 /* ConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectView.swift; sourceTree = "<group>"; };
+		EDBA6488558BE8A14CC45155 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2A15A23C9D7A956D90DEAE3C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8A679140A918E866E457978F /* printers.json */,
+				B60D90B7F77718FCDE3C95C3 /* color_pattern.bin */,
+				ADDC7B11B4420569C0985B13 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		30BAE363BF904CFF4BA52B3A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0E17E11C11FAF263052A3BE3 /* AdvancedPages.swift */,
+				64A5F64520581D082374BE9B /* Components.swift */,
+				E991CAAC4A461398ED588C30 /* ConnectView.swift */,
+				EDBA6488558BE8A14CC45155 /* ContentView.swift */,
+				4475A74890820ACA94AE0E50 /* OpenPrinterComApp.swift */,
+				5EE64CBFA9E491D9CFCBCD8A /* Pages.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5624E3F01804C9A0FC687E23 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				18EEEC901A4315B9D4B80A67 /* USBTransport.swift */,
+				3E4A6B4A2CE1FA5A14EE3BBA /* Discovery.swift */,
+				24C9864DAE91562E65B63155 /* EpsonPrinter.swift */,
+				643BA831B90B6154D8A907E8 /* Errors.swift */,
+				29A410E4E96FE0D4D11E7E0D /* PrinterDatabase.swift */,
+				0723E0D15CEC2006588FFBD4 /* Printing.swift */,
+				9E7F98CE5416D621E5710AB4 /* SNMP.swift */,
+				E48F1CFD01669CDA433FB44F /* SimulatedPrinter.swift */,
+				0AAEE623B241A88CD8DAB835 /* Sockets.swift */,
+				7C22B4E68F7CD1E34C7791D3 /* StatusParser.swift */,
+				1D265D1460D8DB31BAF356CB /* Transport.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D2A57DC1D883FD21FB995169 /* OpenPrinterCom.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D1100826C879F6758E91FC87 /* USB */ = {
+			isa = PBXGroup;
+			children = (
+				9739BDFACC2542F83FA74E5C /* MacUSB.swift */,
+				8A9C4A20305DA43DE52FBB58 /* USBPipe.c */,
+				A1923951A2C0EC5E05F6868D /* USBPipe.h */,
+				BBE71E344F9F6EEE4AEA0D41 /* OpenPrinterCom-Bridging-Header.h */,
+			);
+			path = USB;
+			sourceTree = "<group>";
+		};
+		F7C1B6FE1E0F2D91B2BFE7B8 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				2F5E81911559FC589C8EDCBA /* AppModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		FAD58DE7366495DB4650CFEF = {
+			isa = PBXGroup;
+			children = (
+				3905D7917F2B3429490B01CF /* README.md */,
+				30BAE363BF904CFF4BA52B3A /* App */,
+				F7C1B6FE1E0F2D91B2BFE7B8 /* Model */,
+				5624E3F01804C9A0FC687E23 /* Core */,
+				D1100826C879F6758E91FC87 /* USB */,
+				2A15A23C9D7A956D90DEAE3C /* Resources */,
+				707A1B8AA6F495C9BF6658C2 /* Info.plist */,
+				86024CAD1E83101D97359D73 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* OpenPrinterCom */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 313A21D5BADC6F5632238EBF /* Build configuration list for PBXNativeTarget "OpenPrinterCom" */;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557 /* Sources */,
+				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
+				55B558C7EF820E6E00E5993B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenPrinterCom;
+			productName = OpenPrinterCom;
+			productReference = D2A57DC1D883FD21FB995169 /* OpenPrinterCom.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 288404204E3D452229308317 /* Build configuration list for PBXProject "OpenPrinterCom" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FAD58DE7366495DB4650CFEF;
+			productRefGroup = 86024CAD1E83101D97359D73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* OpenPrinterCom */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AD61098EDF57F88CBE9529 /* printers.json in Resources */,
+				C60727ECED4824D26BA39E54 /* color_pattern.bin in Resources */,
+				92BD27EEFD8E8B17905318D6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D18250B3CBC6FFD147018686 /* USBTransport.swift in Sources */,
+				C6B0A7D8FF12222B6424F8AA /* MacUSB.swift in Sources */,
+				887A775C0B3619DDE30F0D82 /* USBPipe.c in Sources */,
+				E10B0B85FEC05FC3CFEA7699 /* Discovery.swift in Sources */,
+				448A7970A81E163A800E3CFA /* EpsonPrinter.swift in Sources */,
+				2004CA1126A3C8575C09DB0D /* Errors.swift in Sources */,
+				DF04D90C97DC1EA722EC926A /* PrinterDatabase.swift in Sources */,
+				0EA6E59FFCE169E9B636CBE2 /* Printing.swift in Sources */,
+				F4CA85BC0561971018B4122A /* SNMP.swift in Sources */,
+				C57031CF9815ED2B61A34EE9 /* SimulatedPrinter.swift in Sources */,
+				0CE180275C129BA4F7A31BD7 /* Sockets.swift in Sources */,
+				4E0E2EC4B8A2774707DC3F6F /* StatusParser.swift in Sources */,
+				97ED21C377C03BF1BB94464C /* Transport.swift in Sources */,
+				6587F0AE4FF5FF5340CF7ACC /* AppModel.swift in Sources */,
+				BD761EDE980363801595732F /* AdvancedPages.swift in Sources */,
+				03C24907FB50FDEDBC068EBF /* Components.swift in Sources */,
+				9444584676C0B836C4B79F36 /* ConnectView.swift in Sources */,
+				DC9FAE570192D37C27935F1A /* ContentView.swift in Sources */,
+				F2E6823A87ADC8AE03DBE50A /* OpenPrinterComApp.swift in Sources */,
+				A7AC5740F67EAA0F2E92F7B4 /* Pages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2A343E603A2D64755C73B150 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3P34K8FQNY;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					IOKit,
+					"-framework",
+					CoreFoundation,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.wjst.OpenPrinterCom;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "USB/OpenPrinterCom-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3C5975784EB8C8C214FAC427 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3P34K8FQNY;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					IOKit,
+					"-framework",
+					CoreFoundation,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.wjst.OpenPrinterCom;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "USB/OpenPrinterCom-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4E275D5B35DE93CBAFEFB34F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		F76F2F5070883F96D43CA7E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		288404204E3D452229308317 /* Build configuration list for PBXProject "OpenPrinterCom" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F76F2F5070883F96D43CA7E8 /* Debug */,
+				4E275D5B35DE93CBAFEFB34F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		313A21D5BADC6F5632238EBF /* Build configuration list for PBXNativeTarget "OpenPrinterCom" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A343E603A2D64755C73B150 /* Debug */,
+				3C5975784EB8C8C214FAC427 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

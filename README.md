@@ -6,27 +6,27 @@ Native macOS app for monitoring and maintaining Epson inkjet printers over USB o
 
 ## Why
 
-The usual tool for this job on the Mac, WICReset (iWIC), is an Intel app and depends on Rosetta 2. Apple ends general Rosetta 2 support after macOS 27, so Intel apps will no longer start under macOS 28. OpenPrinterCom is a native, open source replacement. If offers similar functions as Epson's own utility program (available at https://ftp.epson.com/drivers/SPR2000_R3000_1326_NA.dmg); keep that in place as I am not including a printer head calibration.
+The usual tool for this job on the Mac, WICReset (iWIC), is an Intel app and depends on Rosetta 2. Apple ends general Rosetta 2 support after macOS 27, so Intel apps will no longer start under macOS 28. OpenPrinterCom is a native, open source replacement. It offers similar functions as Epson's own utility program (available at https://ftp.epson.com/drivers/SPR2000_R3000_1326_NA.dmg); keep that in place as I am not including a printer head calibration.
 
 ## Origin
 
-OpenPrinterCom is a rewrite of **[epson_print_conf](https://github.com/Ircama/epson_print_conf)** by Ircama, a Python/Tk program that is released as a ready-made Windows executable. Protocol logic, printer table and color test page derive from mostly from that project and from [epson_escp2](https://github.com/Ircama/epson_escp2). The USB protocol is a port of [epson-usb](https://pypi.org/project/epson-usb/) by Onur Kesim and Ircama. The R3000 entry comes from `devices.xml` of [ez-reset](https://github.com/CiRIP/ez-reset); keys and waste counter addresses agree with the table of [reinkpy](https://codeberg.org/atufi/reinkpy).
+OpenPrinterCom is a rewrite of **[epson_print_conf](https://github.com/Ircama/epson_print_conf)** by Ircama, a Python/Tk program that is released as a ready-made Windows executable. Protocol logic, printer table and color test page derive mostly from that project and from [epson_escp2](https://github.com/Ircama/epson_escp2). The USB protocol is a port of [epson-usb](https://pypi.org/project/epson-usb/) by Onur Kesim and Ircama. The R3000 entry comes from `devices.xml` of [ez-reset](https://github.com/CiRIP/ez-reset); keys and waste counter addresses agree with the table of [reinkpy](https://codeberg.org/atufi/reinkpy).
 
 ## Functions
 
-| Area           | Function                                                     | Needs model table |
-| -------------- | ------------------------------------------------------------ | ----------------- |
-| Connection     | USB and network search, manual IP address, automatic model detection, demo printer | no                |
-| Overview       | Printer status, errors, warnings, ink levels, firmware       | no                |
-| Overview       | Waste ink levels                                             | yes               |
-| Maintenance    | Nozzle check (two variants), color pattern, head cleaning, power cleaning, paper feed | no                |
-| Waste ink      | Temporary reset, until the printer is switched off           | no                |
-| Waste ink      | Permanent counter reset                                      | yes               |
-| Settings       | Power off timer, date of first use, WiFi MAC address, serial number | yes               |
-| EEPROM         | Read, edit, backup, compare and restore                      | keys only         |
-| Access keys    | Detection of read key and write key                          | no                |
-| Details        | Counters, cartridges, network data, report as text file      | partly            |
-| Change history | Record of all written bytes, with undo                       |                   |
+| Area | Function | Needs model table |
+|---|---|---|
+| Connection | USB and network search, manual IP address, automatic model detection, demo printer | no |
+| Overview | Printer status, errors, warnings, ink levels, firmware | no |
+| Overview | Waste ink levels | yes |
+| Maintenance | Nozzle check (two variants), color pattern, head cleaning, power cleaning, paper feed | no |
+| Waste ink | Temporary reset, until the printer is switched off | no |
+| Waste ink | Permanent counter reset | yes |
+| Settings | Power off timer, date of first use, WiFi MAC address, serial number | yes |
+| EEPROM | Read, edit, backup, compare and restore | keys only |
+| Access keys | Detection of read key and write key | no |
+| Details | Counters, cartridges, network data, report as text file | partly |
+| Change history | Record of all written bytes, with undo | |
 
 Before each EEPROM change the app shows the old and new values. Each byte is read back after writing.
 
@@ -63,6 +63,6 @@ Reports about other models are welcome as issues. Please state model, firmware a
 
 ## License
 
-[EUPL-1.2](LICENSE), as the original. Original work Copyright (c) 2024-2025 Ircama. `Core/USBTransport.swift` is derived from epson-usb (MIT), see [NOTICE](NOTICE).
+[EUPL-1.2](LICENSE), as the original. Original work Copyright (c) 2024-2025 Ircama. This is a modified work: rewritten in Swift by Matthias Wjst with Claude (Anthropic), January 2027. `Core/USBTransport.swift` is derived from epson-usb (MIT), see [NOTICE](NOTICE).
 
 Not affiliated with Epson. Epson is a trademark of Seiko Epson Corporation.
